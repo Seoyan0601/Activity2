@@ -1,0 +1,182 @@
+// ---------- Variables ----------
+$brown: #6f4e37;
+$cream: #fdf6ec;
+$dark: #3b2a1a;
+$white: #fff;
+$font-main: 'Segoe UI', Arial, sans-serif;
+$mobile: 768px;
+
+// ---------- Mixin ----------
+@mixin flex($direction: row) {
+  display: flex;
+  flex-direction: $direction;
+  align-items: center;
+}
+
+@mixin responsive($width) {
+  @media (max-width: $width) {
+    @content;
+  }
+}
+
+// ---------- Base ----------
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: $font-main;
+  color: $dark;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+// ---------- Navbar ----------
+.navbar {
+  background: $brown;
+  padding: 15px 0;
+
+  .container {
+    @include flex(row);
+    justify-content: space-between;
+  }
+
+  .logo {
+    color: $white;
+    font-size: 22px;
+    font-weight: bold;
+  }
+
+  ul {
+    list-style: none;
+    display: flex;
+
+    li {
+      margin-left: 20px;
+
+      a {
+        color: $white;
+        text-decoration: none;
+
+        &:hover {
+          color: $cream;
+        }
+      }
+    }
+  }
+
+  @include responsive($mobile) {
+    ul {
+      display: none;
+    }
+  }
+}
+
+// ---------- Hero ----------
+.hero {
+  background: $cream;
+  text-align: center;
+  padding: 70px 20px;
+
+  h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+    color: $brown;
+  }
+
+  p {
+    font-size: 17px;
+    margin-bottom: 25px;
+  }
+
+  .btn {
+    background: $brown;
+    color: $white;
+    padding: 12px 24px;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block;
+
+    &:hover {
+      background: $dark;
+    }
+  }
+
+  @include responsive($mobile) {
+    padding: 45px 15px;
+
+    h1 {
+      font-size: 26px;
+    }
+  }
+}
+
+// ---------- Menu ----------
+.menu {
+  padding: 60px 0;
+  text-align: center;
+
+  h2 {
+    margin-bottom: 35px;
+    color: $brown;
+  }
+
+  .menu-grid {
+    @include flex(row);
+    justify-content: center;
+    gap: 20px;
+
+    @include responsive($mobile) {
+      flex-direction: column;
+    }
+  }
+
+  .menu-item {
+    flex: 1;
+    background: $cream;
+    padding: 20px;
+    border-radius: 5px;
+
+    h3 {
+      color: $brown;
+      margin-bottom: 8px;
+    }
+
+    .price {
+      font-weight: bold;
+      margin-top: 8px;
+    }
+  }
+}
+
+// ---------- About ----------
+.about {
+  background: $brown;
+  color: $white;
+  text-align: center;
+  padding: 50px 20px;
+
+  h2 {
+    margin-bottom: 15px;
+  }
+
+  p {
+    max-width: 650px;
+    margin: 0 auto;
+  }
+}
+
+// ---------- Footer ----------
+footer {
+  background: $dark;
+  color: $white;
+  text-align: center;
+  padding: 18px 0;
+}

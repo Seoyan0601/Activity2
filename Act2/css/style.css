@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #3b2a1a;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.navbar {
+  background: #6f4e37;
+  padding: 15px 0;
+}
+.navbar .container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.navbar .logo {
+  color: #fff;
+  font-size: 22px;
+  font-weight: bold;
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+}
+.navbar ul li {
+  margin-left: 20px;
+}
+.navbar ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+.navbar ul li a:hover {
+  color: #fdf6ec;
+}
+@media (max-width: 768px) {
+  .navbar ul {
+    display: none;
+  }
+}
+
+.hero {
+  background: #fdf6ec;
+  text-align: center;
+  padding: 70px 20px;
+}
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+  color: #6f4e37;
+}
+.hero p {
+  font-size: 17px;
+  margin-bottom: 25px;
+}
+.hero .btn {
+  background: #6f4e37;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 5px;
+  text-decoration: none;
+  display: inline-block;
+}
+.hero .btn:hover {
+  background: #3b2a1a;
+}
+@media (max-width: 768px) {
+  .hero {
+    padding: 45px 15px;
+  }
+  .hero h1 {
+    font-size: 26px;
+  }
+}
+
+.menu {
+  padding: 60px 0;
+  text-align: center;
+}
+.menu h2 {
+  margin-bottom: 35px;
+  color: #6f4e37;
+}
+.menu .menu-grid {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+@media (max-width: 768px) {
+  .menu .menu-grid {
+    flex-direction: column;
+  }
+}
+.menu .menu-item {
+  flex: 1;
+  background: #fdf6ec;
+  padding: 20px;
+  border-radius: 5px;
+}
+.menu .menu-item h3 {
+  color: #6f4e37;
+  margin-bottom: 8px;
+}
+.menu .menu-item .price {
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.about {
+  background: #6f4e37;
+  color: #fff;
+  text-align: center;
+  padding: 50px 20px;
+}
+.about h2 {
+  margin-bottom: 15px;
+}
+.about p {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+footer {
+  background: #3b2a1a;
+  color: #fff;
+  text-align: center;
+  padding: 18px 0;
+}
+
+/*# sourceMappingURL=style.css.map */
