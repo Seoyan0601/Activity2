@@ -1,4 +1,3 @@
-// ---------- Variables ----------
 $brown: #6f4e37;
 $cream: #fdf6ec;
 $dark: #3b2a1a;
@@ -58,15 +57,16 @@ body {
     list-style: none;
     display: flex;
 
+    
     li {
       margin-left: 20px;
-
+      
       a {
         color: $white;
         text-decoration: none;
 
         &:hover {
-          color: $cream;
+          color: $dark;
         }
       }
     }
@@ -83,7 +83,7 @@ body {
 .hero {
   background: $cream;
   text-align: center;
-  padding: 70px 20px;
+  padding: 70px;
 
   h1 {
     font-size: 36px;
@@ -143,6 +143,7 @@ body {
     background: $cream;
     padding: 20px;
     border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
 
     h3 {
       color: $brown;
